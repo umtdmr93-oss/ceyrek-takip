@@ -1,8 +1,5 @@
 name: Altin Takip
 on:
-  schedule:
-    # UTC saatleri: Türkiye 09:00, 12:00, 15:00, 18:00
-    - cron: "0 6,9,12,15 * * *"
   workflow_dispatch:
 jobs:
   kontrol:
